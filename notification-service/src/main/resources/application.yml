@@ -1,0 +1,26 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: notification-service
+  kafka:
+    bootstrap-servers: localhost:9092
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+app:
+  kafka:
+    topics:
+      order-created: order-created-events
+      order-cancelled: order-cancelled-events
+      payment-processed: payment-processed-events
+      payment-failed: payment-failed-events
+
+logging:
+  level:
+    com.microservices.notification: DEBUG
+</write_to_file>
